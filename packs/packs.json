@@ -1,0 +1,34 @@
+{
+  "packs": [
+    {
+      "id": "medina_01",
+      "nameAr": "المدينة المنورة",
+      "sizeBytes": 3051316,
+      "url": "https://raw.githubusercontent.com/ahmedmehdy862-cyber/monazzem-assets/main/packs/medina_01.zip",
+      "sha256": "269dddb24f2d64dbdce0653b182043f4a914aa8c4a01b41d6e54d5205c6e2ed0",
+      "author": "TheHadiRahim",
+      "license": "CC0 1.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wide_shot_of_the_Green_Dome_at_The_Prophet%27s_Mosque.jpg"
+    },
+    {
+      "id": "quds_01",
+      "nameAr": "قبة الصخرة",
+      "sizeBytes": 1392617,
+      "url": "https://raw.githubusercontent.com/ahmedmehdy862-cyber/monazzem-assets/main/packs/quds_01.zip",
+      "sha256": "f54ca8f21a78247751a4cd4948054ee399c0a006b2722d8301c05b4003bf712f",
+      "author": "Godot13",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Rock,_South_Facade_(2008)_06.jpg"
+    },
+    {
+      "id": "kaaba_01",
+      "nameAr": "الكعبة المشرفة",
+      "sizeBytes": 266625,
+      "url": "https://raw.githubusercontent.com/ahmedmehdy862-cyber/monazzem-assets/main/packs/kaaba_01.zip",
+      "sha256": "2fdaefac07ec5e2cbeb8713980edf3ab957321450b98939cad1da17554a1dbf2",
+      "author": "Adli Wahid",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Kaaba_during_Hajj_-_edited.jpg"
+    }
+  ]
+}

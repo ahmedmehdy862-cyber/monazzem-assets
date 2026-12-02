@@ -1,0 +1,26 @@
+{
+ "madinah": {
+  "sizeBytes": 2233215,
+  "sha256": "0858950ecb868d7d4b5c82d0963147795f7adc0a0fe074a9e2c7c757ccdb2d5a"
+ },
+ "imadi": {
+  "sizeBytes": 3086206,
+  "sha256": "06e705369dc1fcf1438f0d3ccd8d87c687dd78e8a3d1c4f0200ef27095caa41a"
+ },
+ "hamathani": {
+  "sizeBytes": 3476705,
+  "sha256": "0cba411c12bcc4ec890cd0d3ca7aa78a1f26f7bd76afa888f0375aa553fe9ec2"
+ },
+ "afasy": {
+  "sizeBytes": 2908291,
+  "sha256": "50deaf5ae98ad9e386112eca52192227cc8a307849f0aa6549def881def95161"
+ },
+ "slimane": {
+  "sizeBytes": 3349526,
+  "sha256": "caf52c2f1c2ec010152a0f8e1053edc56567f8d1edbc67c6fe914113a03f7851"
+ },
+ "qatami": {
+  "sizeBytes": 2338479,
+  "sha256": "50e32c673d83b92bfb5b8417642e195bf482c4963485b8f4ea7cd0b247a57e1a"
+ }
+}
