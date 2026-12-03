@@ -1,0 +1,141 @@
+{
+ "version": 1,
+ "voices": {
+  "boy": {
+   "files": {
+    "ad1.mp3": {
+     "size": 12909,
+     "sha256": "fbd8919bcc9d8d63c1838e8cf1d97f14a4ea6a5921670731bbb226e558c3a7f5"
+    },
+    "en1.mp3": {
+     "size": 13101,
+     "sha256": "d57a899273f2a7cfcf549a3a7879f848be3f388fb6cc217cbead30a086712f2b"
+    },
+    "en2.mp3": {
+     "size": 19821,
+     "sha256": "58aaab317198ecd7a3f706da8bb756ce85dc3fe92e07c96feff78400b4d740b8"
+    },
+    "en3.mp3": {
+     "size": 22125,
+     "sha256": "cf2ea569bb5d998032a2b34bf495bfdc37e3b7148d81b7745394f6614ac9b25f"
+    },
+    "en4.mp3": {
+     "size": 18861,
+     "sha256": "9244b78f99da93ca3c343c3c48648397815db07f6b68f861984af7bb1d128fab"
+    },
+    "fo1.mp3": {
+     "size": 12141,
+     "sha256": "0d0aa9a8154b0b09f5db785a54f8e911435b81445d4c450ede273392cc23c043"
+    },
+    "fo2.mp3": {
+     "size": 12525,
+     "sha256": "a91b8e02734dcb918cd19091de43bbf8c1cb68c9eadb5b88e4c2698ba3f13daa"
+    },
+    "ge1.mp3": {
+     "size": 22509,
+     "sha256": "569a7b546636e72c59d4dcba3519f789654aed2c9b9764530f55aa3908042172"
+    },
+    "gm1.mp3": {
+     "size": 21165,
+     "sha256": "4c24f1079f0c3d1c6c3a9e1bfaa241318c27f119b399a69676c0ea4fd56b1bf4"
+    },
+    "gm2.mp3": {
+     "size": 18669,
+     "sha256": "4d20b60cddc36460523d3be77a62ebe9d96a22435ace35da90ea3925da4c3cc8"
+    },
+    "rm1.mp3": {
+     "size": 17325,
+     "sha256": "6c079cc0d1a69154283ab829ae0f4c18e46f412bfd4c6539524461505990eacb"
+    },
+    "rm2.mp3": {
+     "size": 20781,
+     "sha256": "bdcdf8921ad392c3d5e45b6ada6924c4b8a780943ed97548b0e55c1a061549d1"
+    },
+    "td1.mp3": {
+     "size": 19821,
+     "sha256": "d77f1ccb823b40b3ebbb17c94aa423fb615ae2e05970b59393c985d6454874c2"
+    },
+    "td2.mp3": {
+     "size": 19821,
+     "sha256": "0e4bf7b2db5ea98c8020c6dba1a005fc20e31497ab0a6fa974055169a7d4b090"
+    },
+    "td3.mp3": {
+     "size": 19245,
+     "sha256": "57b8bf214243b8553a6c9fa619e56a6ae3f517e11086e03eeb39dc310537388b"
+    },
+    "td4.mp3": {
+     "size": 17325,
+     "sha256": "272889b6cd70a3bff209bf109681e0c64a54504c687f6fc80cd0dc0a4a931007"
+    }
+   }
+  },
+  "girl": {
+   "files": {
+    "ad1.mp3": {
+     "size": 14445,
+     "sha256": "9303fe646efea44fe0097643c0f81cad99932a64711a74f91c831d4e464e72ca"
+    },
+    "en1.mp3": {
+     "size": 18669,
+     "sha256": "d8cecbf4a107339e11aa74f450a95dddf23e96b93735db3a1cfa269a68361566"
+    },
+    "en2.mp3": {
+     "size": 15789,
+     "sha256": "7086508f3bdf0bfa0ec22eb270f1bfa25709d370038a4699d5c3701d7fb19689"
+    },
+    "en3.mp3": {
+     "size": 20589,
+     "sha256": "7231bd693ba05cfa98378c1a41b7411a04460314d1e54c74e68027ef61afdad9"
+    },
+    "en4.mp3": {
+     "size": 22509,
+     "sha256": "b5ca513293ad2fa42f91c0060139593653e9798055329e6878ef0a2707158d74"
+    },
+    "fo1.mp3": {
+     "size": 13485,
+     "sha256": "163aab8e47fe25ae7a8f4a5ad5883e4ea08e57628c5eefff14883de059640809"
+    },
+    "fo2.mp3": {
+     "size": 12525,
+     "sha256": "902fa5900eecfe3c312e725cc8b5e0616a553b95678059b4211573f4e435cce0"
+    },
+    "ge1.mp3": {
+     "size": 22509,
+     "sha256": "fa1f2bcc03c9e426e414b8e123e59d72f29e5af8ed1bc465710a5f0089e01534"
+    },
+    "gm1.mp3": {
+     "size": 22701,
+     "sha256": "1b0abfbd626158437f06feca9c15ac19d566d263a122ab0e1b5a31c1dbb7820a"
+    },
+    "gm2.mp3": {
+     "size": 21165,
+     "sha256": "3c7f832d9c76cffcf31316dd87e3af5657bfa4bf646310edb654ad654dd597e0"
+    },
+    "rm1.mp3": {
+     "size": 20589,
+     "sha256": "b0f0fbf47ef9265fc44c28ad1f33dca23657bbe3d16c9cb762b0414678182077"
+    },
+    "rm2.mp3": {
+     "size": 23661,
+     "sha256": "abd26ea93f1cac8825b28e57291d8d7ec861014c62c46b37cd3f27cecdfc956a"
+    },
+    "td1.mp3": {
+     "size": 20589,
+     "sha256": "34ceff386ccbbfc4fa1430f325d9d33fb73ef6697de9bd8b7a047c13bdd8c7e3"
+    },
+    "td2.mp3": {
+     "size": 22125,
+     "sha256": "a499bfeeb54f55ce5cc0b4667e4fc0de5843a01318c4be6ed2abb6928463f522"
+    },
+    "td3.mp3": {
+     "size": 21165,
+     "sha256": "88cb6ec9508451749b365630d84c9d303c7d3bb41a9f0633d4aec875cb88c912"
+    },
+    "td4.mp3": {
+     "size": 19245,
+     "sha256": "7eec8bd329807da84d4ce8d09eea321cd7fdf28f6e90c6c1f6796fc73f678640"
+    }
+   }
+  }
+ }
+}
